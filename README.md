@@ -17,6 +17,7 @@ My name is Maarten Balliauw.
 
 #### 📙 Recent blog posts
 <!--START_SECTION:feed-->
+* [IOptions vs IOptionsSnapshot vs IOptionsMonitor in .NET](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2026-12-01-ioptions-ioptionssnapshot-ioptionsmonitor-which-one-when&#x2F;)
 * [Call for Papers meaning: what happens after you submit](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2019-08-27-what-happens-after-submitting-call-for-papers&#x2F;)
 * [System.Text.Json polymorphic deserialization in .NET](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2020-01-29-deserializing-json-into-polymorphic-classes-with-systemtextjson&#x2F;)
 * [Discriminated unions in C# before C# 15: the workarounds](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2023-09-18-discriminated-unions-in-csharp&#x2F;)
@@ -26,7 +27,6 @@ My name is Maarten Balliauw.
 * [ValidateAntiForgeryToken in ASP.NET Core: unit test for it](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2019-01-11-unit-testing-for-validateantiforgerytoken-and-clever-navigation-in-the-resharper-rider-test-runner&#x2F;)
 * [Run Azurite storage emulator in Docker with Rider](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2020-06-09-run-azurite-in-docker-with-rider-and-keep-azure-storage-data-local-to-a-solution&#x2F;)
 * [Server-Timing Headers in ASP.NET Core: Backend Metrics in Browser DevTools](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2026-10-22-server-timing-headers-in-aspnet-core&#x2F;)
-* [Device Bound Session Credentials in ASP.NET Core](https:&#x2F;&#x2F;blog.maartenballiauw.be&#x2F;posts&#x2F;2026-09-16-device-bound-session-credentials-in-aspnet-core&#x2F;)
 <!--END_SECTION:feed-->
 
 #### ❓ Quick bits
